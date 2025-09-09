@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock - BSG Colombia</title>
+    <link rel="stylesheet" href="stock.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <div class="logo">
+        <img src="BSG.png" alt="Logo BSG" class="logo-img">
+        <div class="logo-text">
+            <h2>BSG <span>Colombia</span></h2>
+            <p>Energía Solar Sostenible</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="stock.html">Stock</a></li>
+            <li><a href="soporte.html">Soporte</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-actions">
+        <a href="#" class="btn-contact">Contactar</a>
+        <div class="user-menu">
+            <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Usuario" class="user-icon">
+            <ul class="user-dropdown">
+                <li><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="registro.html">Registrarse</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+    <!-- Contenido de stock -->
+    <main class="stock-container">
+        <h1>Inventario en Tiempo Real</h1>
+        <p class="stock-subtitle">Consulta la disponibilidad de nuestros productos</p>
+
+        <div class="stock-grid">
+            <!-- Búsqueda -->
+            <div class="stock-search">
+                <h3>Búsqueda de Productos</h3>
+                <input type="text" placeholder="Buscar producto...">
+                <select>
+                    <option>Todas las categorías</option>
+                    <option>Paneles Solares</option>
+                    <option>Baterías</option>
+                    <option>Inversores</option>
+                </select>
+                <button class="btn-buscar">🔍 Buscar Stock</button>
+            </div>
+
+            <!-- Lista de Stock -->
+            <div class="stock-list">
+                <h3>Stock Disponible</h3>
+
+                <div class="stock-item en-stock">
+                    <strong>☀️ Panel Solar 300W</strong>
+                    <span>Código: PS-300-BSG</span>
+                    <span>45 unidades - En stock</span>
+                </div>
+
+                <div class="stock-item pocas-unidades">
+                    <strong>🔋 Batería Litio 100Ah</strong>
+                    <span>Código: BL-100-BSG</span>
+                    <span>8 unidades - Stock bajo</span>
+                </div>
+
+                <div class="stock-item en-stock">
+                    <strong>⚡ Inversor 2000W</strong>
+                    <span>Código: INV-2000-BSG</span>
+                    <span>23 unidades - En stock</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resumen inventario -->
+        <section class="inventario-info">
+            <h2>Resumen del Inventario</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>12</h3>
+                    <p>Productos Totales</p>
+                </div>
+                <div class="info-card">
+                    <h3>4</h3>
+                    <p>Con Stock Bajo</p>
+                </div>
+                <div class="info-card">
+                    <h3>2</h3>
+                    <p>Sin Stock</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="BSG.png" alt="Logo BSG" class="footer-img">
+                    <div>
+                        <h3>BSG Colombia</h3>
+                        <p>Energía Solar</p>
+                    </div>
+                </div>
+                <p class="footer-desc">Líderes en soluciones de energía solar sostenible para Colombia.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Productos</h4>
+                <ul>
+                    <li><a href="#">Paneles Solares</a></li>
+                    <li><a href="#">Baterías</a></li>
+                    <li><a href="#">Inversores</a></li>
+                    <li><a href="#">Accesorios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#">Instalación</a></li>
+                    <li><a href="#">Mantenimiento</a></li>
+                    <li><a href="#">Consultoría</a></li>
+                    <li><a href="#">Financiación</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul class="contact-info">
+                    <li>📍 Bogotá, Colombia</li>
+                    <li>📞 +57 (1) 234-5678</li>
+                    <li>✉️ info@bsgcolombia.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 BSG Colombia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

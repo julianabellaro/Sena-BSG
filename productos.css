@@ -1,0 +1,800 @@
+/* ---------- Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9; /* Fondo amigable */
+}
+
+/* ---------- Header ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo-text h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1e3a8a; 
+    margin-bottom: 3px;
+}
+
+.logo-text h2 span {
+    color: #2563eb; 
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #f59e0b; 
+}
+
+.btn-contact {
+    background-color: #f59e0b;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.btn-contact:hover {
+    background-color: #d97706;
+}
+
+/* ---------- Menú Usuario ---------- */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-menu {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.user-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #1e3a8a;
+    padding: 3px;
+    transition: 0.3s;
+}
+
+.user-icon:hover {
+    border-color: #f59e0b;
+}
+
+.user-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    margin-top: 10px;
+    background: #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 160px;
+    z-index: 1000;
+}
+
+.user-dropdown li {
+    padding: 10px 20px;
+}
+
+.user-dropdown li a {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: bold;
+    display: block;
+    transition: 0.3s;
+}
+
+.user-dropdown li a:hover {
+    background: #f8f8f8;
+    color: #f59e0b;
+}
+
+.user-menu:hover .user-dropdown {
+    display: block;
+}
+
+/* ---------- Productos ---------- */
+.productos-container {
+    padding: 60px;
+    text-align: center;
+}
+
+.productos-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #1e3a8a;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.producto {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.producto img {
+    max-width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.producto p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* ---------- Footer Compacto ---------- */
+footer {
+    background-color: #111827; 
+    color: #fff;
+    padding: 30px 50px 15px; /* reducido */
+    margin-top: auto; 
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px; /* menos espacio entre columnas */
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.footer-img {
+    width: 35px;
+    height: 35px;
+}
+
+.footer-desc {
+    font-size: 0.85rem;
+    color: #ccc;
+    margin-top: 8px;
+    max-width: 220px;
+    line-height: 1.4;
+}
+
+.footer-col h4 {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 6px;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #f59e0b; 
+}
+
+.contact-info li {
+    color: #ccc;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 0.8rem;
+    color: #888;
+}
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Asegurar que body y html ocupen toda la altura */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Usamos flexbox para que el footer se quede abajo */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+/* Hacer que el contenido principal empuje el footer */
+main, section.hero {
+    flex: 1;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo-text h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1e3a8a; 
+    margin-bottom: 3px;
+}
+
+.logo-text h2 span {
+    color: #2563eb; 
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #f59e0b; 
+}
+
+.btn-contact {
+    background-color: #f59e0b;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.btn-contact:hover {
+    background-color: #f59e0b;
+}
+
+/* Hero (solo en index) */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: #f59e0b;
+    height: 100vh;
+    color: rgb(0, 0, 0);
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color: hsl(32, 100%, 40%);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    border: 2px solid rgb(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.hero-image img {
+    max-width: 400px;
+    height: auto;
+}
+
+/* Productos */
+.productos-container {
+    padding: 60px;
+    text-align: center;
+}
+
+.productos-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #1e3a8a;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.producto {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+.producto img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background-color: #111827; 
+    color: #fff;
+    padding: 50px 80px 20px;
+    margin-top: auto; /* Footer siempre al fondo */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.footer-img {
+    width: 40px;
+    height: 40px;
+}
+
+.footer-desc {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 10px;
+    max-width: 250px;
+}
+
+.footer-col h4 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #f59e0b; 
+}
+
+.contact-info li {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #888;
+}
+/* Formularios (Registro e Inicio de Sesión) */
+.form-container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.form-container h1 {
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-container label {
+    text-align: left;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.form-container button {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.form-container p {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.form-container a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+/* ---------- Menú de Usuario ---------- */
+.user-menu {
+    position: relative;
+    display: inline-block;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.user-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #1e3a8a;
+    padding: 3px;
+    transition: 0.3s;
+}
+
+.user-icon:hover {
+    border-color: #f59e0b;
+}
+
+.user-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    margin-top: 10px;
+    background: #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 160px;
+    z-index: 1000;
+}
+
+.user-dropdown li {
+    padding: 10px 20px;
+}
+
+.user-dropdown li a {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: bold;
+    display: block;
+    transition: 0.3s;
+}
+
+.user-dropdown li a:hover {
+    background: #f8f8f8;
+    color: #f59e0b;
+}
+
+/* Mostrar menú al pasar el mouse */
+.user-menu:hover .user-dropdown {
+    display: block;
+}
+/* Contenedor de Contactar + Usuario */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* distancia entre Contactar y el ícono de usuario */
+}
+/* ---------- Stock ---------- */
+.stock-container {
+    padding: 60px;
+    text-align: center;
+}
+
+.stock-container h1 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+
+.stock-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.stock-table th, .stock-table td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.stock-table th {
+    background: #2563eb;
+    color: #fff;
+    text-align: left;
+}
+
+.stock-table td {
+    text-align: left;
+}
+
+.en-stock {
+    color: green;
+    font-weight: bold;
+}
+
+.pocas-unidades {
+    color: orange;
+    font-weight: bold;
+}
+
+.sin-stock {
+    color: red;
+    font-weight: bold;
+}
+
+/* ---------- Soporte ---------- */
+textarea {
+    resize: none;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+/* ---------- Nosotros ---------- */
+.nosotros-container {
+    padding: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.nosotros-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+.nosotros-container p {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.mision-vision {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.mision-vision .card {
+    flex: 1;
+    min-width: 280px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.mision-vision h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.valores h2 {
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+.valores ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 2;
+}
